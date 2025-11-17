@@ -1,0 +1,4 @@
+Configuration,Units,Dropout,Test_RMSE
+Baseline (50 units),50,0.2,35.96759178457722
+32 units,32,0.2,37.50534866571209
+100 units,100,0.2,33.51641861052926
